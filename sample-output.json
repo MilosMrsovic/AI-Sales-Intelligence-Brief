@@ -1,31 +1,43 @@
 {
   "leadScore": 87,
+  "scoreBreakdown": {
+    "buyingIntent": 23,
+    "valuePotential": 22,
+    "urgency": 12,
+    "budgetSignal": 13,
+    "scopeClarity": 8,
+    "informationQuality": 9
+  },
   "opportunityLevel": "High",
   "recommendedService": "Premium",
-  "potentialValue": "5000-10000",
-  "summary": "Prospect is requesting a full kitchen remodel with a tight two week timeline and a clear budget range. Strong buying intent based on urgency and budget clarity.",
+  "potentialValue": "$5,000-$10,000",
+  "summary": "The prospect is requesting a full kitchen remodel with multiple services, a clear budget range, and a short timeline. The selected Standard service does not appear to match the scope described, indicating a potentially higher-value opportunity.",
   "facts": {
     "serviceRequested": "Standard",
-    "scope": "Full kitchen remodel including cabinets, countertops, and flooring",
+    "scope": "Full kitchen remodel including cabinets, countertops, backsplash, flooring, and a possible kitchen island.",
     "urgency": "Within 2 weeks",
     "budget": "$5,000-$10,000"
   },
   "signals": [
     "Multiple services requested within one project",
-    "Strong buying intent based on timeline urgency",
-    "Budget range provided upfront without being asked"
+    "Strong buying intent based on the short timeline",
+    "Budget range provided upfront",
+    "Potential mismatch between selected service and described scope"
   ],
   "redFlags": [
-    "Selected service tier (Standard) does not match the scope described, which suggests Premium or Custom"
+    "Selected service tier may not match the actual project scope",
+    "Exact scope has not been confirmed",
+    "Budget may refer to labor only or total project cost"
   ],
   "questionsForCloser": [
-    "Confirm full project scope, does this include electrical or plumbing changes",
-    "Clarify whether the budget range includes materials or labor only",
-    "Ask if there are other rooms being considered for future projects"
+    "Can you confirm the full project scope, including whether any electrical or plumbing work is required?",
+    "Does the $5,000-$10,000 budget include both materials and labor?",
+    "Are there any additional areas or services you are considering?",
+    "What would your ideal project completion date be?"
   ],
-  "salesApproach": "Lead with the discrepancy between selected service and described scope. Position Premium as the right fit given the full remodel description, and use the tight timeline to create urgency around booking a start date on the call.",
+  "salesApproach": "Focus first on confirming the complete project scope rather than presenting a price immediately. Explore the additional services mentioned and determine whether the Premium service is the appropriate fit.",
   "dataQuality": "Medium",
   "assumptions": [
-    "Assumed budget range refers to total project cost since it was not specified"
+    "The budget range is assumed to represent the total project budget because the prospect did not specify whether it includes materials and labor."
   ]
 }
