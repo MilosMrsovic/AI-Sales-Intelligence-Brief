@@ -1,0 +1,31 @@
+{
+  "leadScore": 87,
+  "opportunityLevel": "High",
+  "recommendedService": "Premium",
+  "potentialValue": "5000-10000",
+  "summary": "Prospect is requesting a full kitchen remodel with a tight two week timeline and a clear budget range. Strong buying intent based on urgency and budget clarity.",
+  "facts": {
+    "serviceRequested": "Standard",
+    "scope": "Full kitchen remodel including cabinets, countertops, and flooring",
+    "urgency": "Within 2 weeks",
+    "budget": "$5,000-$10,000"
+  },
+  "signals": [
+    "Multiple services requested within one project",
+    "Strong buying intent based on timeline urgency",
+    "Budget range provided upfront without being asked"
+  ],
+  "redFlags": [
+    "Selected service tier (Standard) does not match the scope described, which suggests Premium or Custom"
+  ],
+  "questionsForCloser": [
+    "Confirm full project scope, does this include electrical or plumbing changes",
+    "Clarify whether the budget range includes materials or labor only",
+    "Ask if there are other rooms being considered for future projects"
+  ],
+  "salesApproach": "Lead with the discrepancy between selected service and described scope. Position Premium as the right fit given the full remodel description, and use the tight timeline to create urgency around booking a start date on the call.",
+  "dataQuality": "Medium",
+  "assumptions": [
+    "Assumed budget range refers to total project cost since it was not specified"
+  ]
+}
