@@ -1,5 +1,7 @@
 # AI Sales Intelligence Brief
 
+Built by [Heaq Digital](https://heaqdigital.com), an automation studio for US service businesses. Full write-up: GoHighLevel automation https://heaqdigital.com/gohighlevel-automation
+
 An automation that analyzes booking form data before a sales call starts, scores the lead, flags buying signals and red flags, and generates a concise PDF brief the closer reads before they pick up the phone.
 
 ![Sales Brief Architecture](sales_brief_architecture.png)
